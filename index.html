@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiHo — Coffee · Eatery · Experiences | Rohtak</title>
+<meta name="description" content="MiHo is an Australian-inspired café in Rohtak, Haryana. Specialty coffee, matcha, fresh vegetarian food, games, an RC zone and décor you can take home.">
+<meta name="theme-color" content="#5e2230">
+<meta property="og:title" content="MiHo — Coffee · Eatery · Experiences">
+<meta property="og:description" content="Australian-inspired café in Rohtak. Good food, good coffee, good moments.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/og.jpg">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Helps Google show the café properly in search -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "MiHo",
+  "slogan": "Coffee · Eatery · Experiences",
+  "servesCuisine": ["Coffee", "Café", "Vegetarian"],
+  "openingHours": "Mo-Su 08:00-24:00",
+  "address": { "@type": "PostalAddress", "streetAddress": "Opposite BMU Gate No. 3, Sector 27", "addressLocality": "Rohtak", "addressRegion": "Haryana", "addressCountry": "IN" },
+  "sameAs": ["https://www.instagram.com/miho.eats/"]
+}
+</script>
+</head>
+<body>
+
+<div class="soon">☕ <b>Online ordering is coming soon.</b> Until then, order and pay at the counter, or follow <a href="https://www.instagram.com/miho.eats/" target="_blank" rel="noopener">@miho.eats</a> for updates.</div>
+
+<header id="top">
+  <nav class="wrap nav">
+    <a href="#home" class="logo"><img src="images/logo.png" alt="" onerror="this.remove()"><b>MiHo</b></a>
+    <button class="menu-toggle" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <ul class="links" onclick="this.classList.remove('open')">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#visit">Visit us</a></li>
+      <li><a href="#order">Order online</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- ================= HOME ================= -->
+  <section class="hero" id="home" style="--hero-img:url('images/hero.jpg')">
+    <div class="wrap">
+      <p class="eyebrow">Rohtak · Haryana</p>
+      <h1>MiHo</h1>
+      <p class="eyebrow sub">Coffee · Eatery · Experiences</p>
+      <svg class="squiggle" viewBox="0 0 90 14" fill="none" stroke="#b98a5a" stroke-width="2"><path d="M1 7c7-8 15 8 22 0s15-8 22 0 15 8 22 0 15-8 22 0"/></svg>
+      <p class="lead">Inspired by Australia's laid-back café culture. Good food, good coffee, good moments.</p>
+      <div class="cta">
+        <a href="#menu" class="btn solid">View the menu</a>
+        <a href="#visit" class="btn ghost">Find us</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="know">
+      <div class="rv"><span>01</span><h3>No fast food here</h3><p>Slow down, chat and enjoy the music while we prepare your food fresh.</p></div>
+      <div class="rv"><span>02</span><h3>Order &amp; pay at the counter</h3><p>Then find a seat. Fresh food takes around 20–25 minutes.</p></div>
+      <div class="rv"><span>03</span><h3>Make time to play</h3><p>Ask our team about the games and the RC zone.</p></div>
+      <div class="rv"><span>04</span><h3>Love a décor piece?</h3><p>Selected showpieces are for sale — just ask at the counter.</p></div>
+    </div>
+  </div>
+
+  <!-- ================= MENU ================= -->
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <div class="menu-head rv">
+        <p class="eyebrow">Freshly prepared · made to share</p>
+        <h2 class="title">The Menu</h2>
+        <p>All food is vegetarian. Prices in ₹, taxes extra as applicable.</p>
+      </div>
+      <nav class="tabs" id="tabs" aria-label="Menu sections"></nav>
+      <div id="menuBody"></div>
+      <p class="allergen">Allergies or dietary needs? Please tell our team before ordering.</p>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="rv">
+        <p class="eyebrow">The thought behind MiHo</p>
+        <h2 class="title">A space beyond the usual café</h2>
+        <p>MiHo began with a simple love for the little things that make a day special — a good cup of coffee, time outdoors,
+          food worth slowing down for, beautiful things that catch your eye, and moments spent together without watching the clock.</p>
+        <p>Inspired by the easygoing café culture of Australia, we wanted to bring that feeling to life in a space where coffee,
+          food, creativity and discovery come together naturally. Every corner has something to discover, and every visit has its own little story.</p>
+        <p class="quote">Come for the coffee. Stay for the experience.<br>Leave with a little piece of MiHo.</p>
+      </div>
+      <div class="about-card rv">
+        <div><span class="ic">☕</span><span><h4>Thoughtfully made coffee</h4><p>Classics, cold icons, whisked matcha and our MiHo signatures.</p></span></div>
+        <div><span class="ic">🥗</span><span><h4>Feel-good food</h4><p>Fresh, wholesome and 100% vegetarian. No mayonnaise, ever.</p></span></div>
+        <div><span class="ic">🌿</span><span><h4>Backyard &amp; outdoors</h4><p>Gather with friends and unwind in the little corners of the backyard.</p></span></div>
+        <div><span class="ic">🎨</span><span><h4>Studio, games &amp; RC zone</h4><p>Create something of your own, or ask the team what's on today.</p></span></div>
+        <div><span class="ic">🏺</span><span><h4>Décor you can take home</h4><p>Selected showpieces are for sale — ask at the counter.</p></span></div>
+      </div>
+    </div>
+    <div class="wrap" style="text-align:center"><span class="pill">GOOD FOOD • GOOD COFFEE • GOOD MOMENTS</span></div>
+  </section>
+
+  <!-- ================= VISIT ================= -->
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div class="rv" style="text-align:center">
+        <p class="eyebrow">Come say hello</p>
+        <h2 class="title">Visit us</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="info rv">
+          <div><h4>Address</h4><p id="addr"></p></div>
+          <div><h4>Open daily</h4><p id="hours"></p></div>
+          <div><h4>Follow our journey</h4><p><a id="insta" target="_blank" rel="noopener"></a></p></div>
+          <div class="acts">
+            <a class="btn solid" id="dirBtn" target="_blank" rel="noopener">📍 Get directions</a>
+          </div>
+        </div>
+        <div class="map rv"><iframe id="mapFrame" title="MiHo on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ORDER ONLINE (SOON) ================= -->
+  <section class="order" id="order">
+    <div class="wrap">
+      <div class="order-box rv">
+        <p class="eyebrow" style="color:#e8cfc6">Coming soon</p>
+        <h2>Order online</h2>
+        <p>We're getting online ordering ready — pre-order your coffee and food and pick it up fresh. Follow us to know the day it goes live.</p>
+        <div class="cta" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <a class="btn solid" id="instaBtn" target="_blank" rel="noopener">Follow @miho.eats</a>
+          <a class="btn" href="#menu">Browse the menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="tri">MIHO • COFFEE • EATERY • EXPERIENCES</p>
+  <p>© <span id="yr"></span> MiHo, Rohtak · Thank you for being part of our story.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
