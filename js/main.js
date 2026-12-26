@@ -43,19 +43,33 @@ renderMenu();
 fillCafe();
 
 // tabs: jump to a section, and highlight the section on screen
+const tabFor = (id) => document.querySelector(`.tab[data-go="${id}"]`);
+const cats = [...document.querySelectorAll('.cat')];
+let current = '', jumpingTo = '', jumpTimer;
+function highlight(id) {
+  if (!id || id === current) return; current = id;
+  document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('on', t.dataset.go === id));
+  const t = tabFor(id), bar = document.getElementById('tabs');
+  bar.scrollTo({ left: t.offsetLeft - (bar.clientWidth - t.offsetWidth) / 2, behavior: 'smooth' });
+}
+function onScroll() {
+  if (jumpingTo) return;                       // a tab was tapped: keep that one lit
+  const line = 150;                            // just under the sticky tab bar
+  let id = cats[0].id;
+  for (const c of cats) if (c.getBoundingClientRect().top <= line) id = c.id;
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) {   // bottom of page
+    const last = cats[cats.length - 1]; if (last.getBoundingClientRect().top < innerHeight) id = last.id;
+  }
+  highlight(id.slice(4));
+}
 document.getElementById('tabs').addEventListener('click', (e) => {
   const id = e.target.dataset.go; if (!id) return;
   const el = document.getElementById('cat-' + id);
+  jumpingTo = id; highlight(id);
+  clearTimeout(jumpTimer); jumpTimer = setTimeout(() => { jumpingTo = ''; }, 900);
   window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 130, behavior: 'smooth' });
 });
-const tabFor = (id) => document.querySelector(`.tab[data-go="${id}"]`);
-const spy = new IntersectionObserver((entries) => entries.forEach((en) => {
-  if (!en.isIntersecting) return;
-  document.querySelectorAll('.tab').forEach((t) => t.classList.remove('on'));
-  const t = tabFor(en.target.id.slice(4)); t.classList.add('on');
-  t.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
-}), { rootMargin: '-40% 0px -55% 0px' });
-document.querySelectorAll('.cat').forEach((c) => spy.observe(c));
+addEventListener('scroll', onScroll, { passive: true });
 
 // gentle fade-in on scroll + header border
 const rv = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); rv.unobserve(e.target); } }), { threshold: .12 });
